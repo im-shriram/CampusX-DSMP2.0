@@ -1,4 +1,1 @@
-*.docx
-*.excalidraw
-*data
-*Notes.ipynb
+.venv
